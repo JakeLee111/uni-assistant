@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-11-28 08:05 (Asia/Bangkok)
+Last report: 2026-11-29 08:05 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -10,8 +10,9 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-11-23 09:30Z (16:30) | ITE210 | Assignment | Class Activity (1) - Week 1, 20 pts | 2026-11-26 (first seen) | ❌ past due | Submission status unknown; check Blackboard. Dropped from report 26 Nov | 2026-11-26 | |
 | 2026-11-27 | STIU | Event | Job Fair + Open House (16 companies); ITE slot 12:00–13:00 | 2026-11-12 | ✅ passed | Optional | 2026-11-27 | |
 | 2026-11-27 | ITE353 | Class | No class Fri 27 Nov (Open House); make-up details TBA from prof | 2026-11-25 | 📢 | Watch for make-up date | 2026-11-27 | |
-| 2026-11-30 12:30 | BSC120 | Assignment | 02_CA_Week_2 (Coding Club Mini Website), 10 pts | 2026-11-22 | ⬜ | | 2026-11-28 | |
-| 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ⬜ | | 2026-11-28 | |
+| 2026-11-30 12:30 | BSC120 | Assignment | 02_CA_Week_2 (Coding Club Mini Website), 10 pts | 2026-11-22 | ⬜ | | 2026-11-29 | |
+| 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ⬜ | | 2026-11-29 | |
+| 2026-12-05 | BSC/CIS Advising | Registration | Term 3/2026 course selection via advising site (email Surekha Lanka) | 2026-11-28 (first seen) | ⬜ | Action needed | 2026-11-29 | |
 | 2026-12-08 12:30 | PSY101 | Class | Make-up class for 10 Dec holiday, Room 2302 | 2026-11-19 | ⬜ | | 2026-11-23 | |
 | 2026-12-10 23:59 | ITE210 | Assignment | Assignment (1) - Week 2, 20 pts | 2026-11-28 (first seen) | ⬜ | | 2026-11-28 | |
 | 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
@@ -22,6 +23,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 ## Announcements log
 | Date | Course | Summary | Action |
 |---|---|---|---|
+| 2026-11-28 | Advising | Email: Term 3/2026 course selection open, deadline 5 Dec; advising appointments bookable online | Choose courses by 5 Dec | 2026-11-29 | |
 | 2026-11-26 | ITE210 | Make-up classes: Wed 16 Dec and Wed 13 Jan, 12:30–14:30 (Rooms 1204 / 2503) | Add to calendar | 2026-11-27 | |
 | 2026-11-25 | ITE353 | No class Fri 27 Nov (Open House); make-up TBA; encouraged to attend Job Fair (ITE slot 12–1 PM) | Wait for make-up date | 2026-11-26 | |
 | 2026-11-19 | CSC357 | Prof. Shuvra sent another AI Capstone grading email (class activities 15% explanation; body truncated) | Read full email | 2026-11-23 | |

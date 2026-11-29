@@ -1,13 +1,15 @@
-Sat 28 Nov
+Sun 29 Nov
 
 URGENT
-None
+1. BSC120 02_CA_Week_2 (Coding Club Mini Website) — Mon 30 Nov 12:30 · due tomorrow
+2. Advising email — choose Term 3 courses by 5 Dec ⚠️
 
 UPCOMING
-1. BSC120 Coding Club Mini Website (CA Week 2) — Mon 30 Nov 12:30 · start today
-2. PSY101 Make-up class — Tue 1 Dec 12:30, Room 2204
-3. ITE210 Assignment (1) Week 2 — Thu 10 Dec 23:59 (new)
+3. PSY101 make-up class — Tue 1 Dec 12:30, Room 2204
 
-Still open: payment THB 70,860 (date TBA) ⚠️, CSC357 grade meeting, ITE353 make-up TBA, PSY101 class 8 Dec, ITE210 make-ups 16 Dec / 13 Jan
+ANNOUNCEMENTS
+• Email: advising office lets you book lecturer appointments online
 
-Next: Work on the BSC120 Mini Website — due Monday 12:30.
+Still open: PSY101 make-up 8 Dec, ITE210 Assignment 2 (10 Dec), payment, CSC357 grade meeting
+
+Next: finish and submit BSC120 02_CA_Week_2 before Monday 12:30, then pick Term 3 courses.
