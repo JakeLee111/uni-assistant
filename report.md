@@ -1,10 +1,13 @@
-Mon 30 Nov
+Wed 2 Dec
 
 URGENT
-1. BSC120 02_CA_Week_2 (Coding Club Mini Website) — due today 12:30 ⚠️
-2. Advising — choose Term 3 courses by Sat 5 Dec ⚠️
-3. PSY101 make-up class — tomorrow Tue 1 Dec 12:30, Room 2204
+1. ITE210 Class Activity (2) Week 3 — Thu 3 Dec 16:30 · new, due tomorrow
+2. Advising — Term 3 course selection by Sat 5 Dec ⚠️
+3. Password expires 16 Dec 08:49 — change at accounts.stamford.edu ⚠️
 
-Still open: PSY101 make-up 8 Dec, ITE210 Assignment 2 (10 Dec), payment (date TBA), CSC357 grade meeting
+UPCOMING
+4. PSY101 Midterm Paper (critical thinking, online) — Thu 24 Dec 09:30 · new · start writing by ~10 Dec
 
-Next: submit BSC120 02_CA_Week_2 before 12:30 today.
+Still open: ITE210 Assignment 2 (10 Dec), PSY101 make-up 8 Dec, ITE210 make-up 16 Dec, tuition payment, ITE353 make-up date TBA, CSC357 grade meeting
+
+Next: finish ITE210 Class Activity (2) today, then pick Term 3 courses.
