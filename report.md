@@ -1,13 +1,12 @@
-Wed 2 Dec
+Thu 3 Dec
 
 URGENT
-1. ITE210 Class Activity (2) Week 3 — Thu 3 Dec 16:30 · new, due tomorrow
-2. Advising — Term 3 course selection by Sat 5 Dec ⚠️
-3. Password expires 16 Dec 08:49 — change at accounts.stamford.edu ⚠️
+1. ITE210 Class Activity (2) — due today 16:30
+2. BSC/CIS Advising — pick Term 3 courses by Sat 5 Dec ⚠️
 
 UPCOMING
-4. PSY101 Midterm Paper (critical thinking, online) — Thu 24 Dec 09:30 · new · start writing by ~10 Dec
+None new
 
-Still open: ITE210 Assignment 2 (10 Dec), PSY101 make-up 8 Dec, ITE210 make-up 16 Dec, tuition payment, ITE353 make-up date TBA, CSC357 grade meeting
+Still open: PSY101 make-up 8 Dec, ITE210 Assignment (1) 10 Dec, password change by 16 Dec ⚠️, ITE210 make-up 16 Dec, PSY101 Midterm Paper 24 Dec, tuition payment (date TBA), CSC357 prof meeting (Term 3 wk 1)
 
-Next: finish ITE210 Class Activity (2) today, then pick Term 3 courses.
+Next: finish ITE210 Class Activity (2) before 16:30 → Blackboard > ITE210 > Assignments
