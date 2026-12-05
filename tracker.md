@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-04 08:05 (Asia/Bangkok)
+Last report: 2026-12-05 08:05 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -14,11 +14,12 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ✅ passed | | 2026-11-30 | |
 | 2026-12-03 14:10 | CSC353 | Assignment | Class Activity (ITE353 course), 100 pts | 2026-12-03 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-04 | |
 | 2026-12-03 16:30 | ITE210 | Assignment | Class Activity (2) - Week 3, 25 pts | 2026-12-02 (first seen) | ❌ past due | Submission status unknown; check Blackboard | 2026-12-03 | |
-| 2026-12-05 12:15 | BSC120 | Assignment | 01_Assignment_Week_3 (HTML Elements Review), 100 pts | 2026-12-02 | ⬜ | | 2026-12-04 | |
-| 2026-12-05 | BSC/CIS Advising | Registration | Term 3/2026 course selection via advising site (email Surekha Lanka) | 2026-11-28 (first seen) | ⬜ | Action needed | 2026-12-04 | |
-| 2026-12-08 12:30 | PSY101 | Class | Make-up class for 10 Dec holiday, Room 2302 | 2026-11-19 | ⬜ | | 2026-11-23 | |
+| 2026-12-05 12:15 | BSC120 | Assignment | 01_Assignment_Week_3 (HTML Elements Review), 100 pts | 2026-12-02 | ⬜ | | 2026-12-05 | |
+| 2026-12-05 | BSC/CIS Advising | Registration | Term 3/2026 course selection via advising site (email Surekha Lanka) | 2026-11-28 (first seen) | ⬜ | Action needed; deadline today | 2026-12-05 | |
+| 2026-12-08 12:30 | PSY101 | Class | Make-up class for 10 Dec holiday, Room 2302 | 2026-11-19 | ⬜ | | 2026-12-05 | |
 | 2026-12-10 23:59 | ITE210 | Assignment | Assignment (1) - Week 2, 20 pts | 2026-11-28 (first seen) | ⬜ | | 2026-11-28 | |
 | 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
+| 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ⬜ | | 2026-12-05 | |
 | 2026-12-16 08:49 | Stamford IT | Password | Domain password expires; change at accounts.stamford.edu | 2026-12-01 | ⬜ | ⚠️ Action needed (expired password breaks scraper) | 2026-12-02 | |
 | 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ⬜ | APA style guide + AI-use rules posted | 2026-12-02 | |
 | 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
