@@ -1,11 +1,15 @@
-# Handles your Telegram messages: done/snooze/undo/report edit tracker.md directly; anything else asks Gemini (read-only).
-# Triggered every 5 min by cron-job.org (workflow_dispatch) or the schedule below.
+# Handles your Telegram messages. Telegram -> Cloudflare Worker (cloudflare/worker.js) -> this workflow,
+# usually within a minute. Gemini reads the message and proposes changes; scripts/reply.py edits tracker.md
+# (done / snooze / undo / new date / note / new item) or just answers. Run it by hand from the Actions tab to test.
 name: telegram-reply
 on:
-  schedule:
-    - cron: '*/10 * * * *'
+  repository_dispatch:
+    types: [telegram]
   workflow_dispatch:
-concurrency: telegram-reply
+    inputs:
+      text:
+        description: Message to handle (as if sent on Telegram)
+        required: true
 permissions:
   contents: write
 jobs:
@@ -14,32 +18,36 @@ jobs:
     env:
       TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+      MSG: ${{ github.event.client_payload.text || inputs.text }}
+      MSG_ID: ${{ github.event.client_payload.message_id }}
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch your messages
-        id: poll
-        run: |
-          curl -sf "https://api.telegram.org/bot$TOKEN/getUpdates?timeout=0" > updates.json
-          # only text messages from your own chat; confirm them so they are not read twice
-          jq -r --arg c "$CHAT" '[.result[] | select(.message.chat.id|tostring==$c) | .message.text // empty] | join("\n")' updates.json > request.txt
-          LAST=$(jq '[.result[].update_id] | max // empty' updates.json)
-          [ -n "$LAST" ] && curl -sf "https://api.telegram.org/bot$TOKEN/getUpdates?offset=$((LAST+1))&timeout=0" > /dev/null
-          rm updates.json
-          if [ -s request.txt ]; then echo "has=true" >> "$GITHUB_OUTPUT"; fi
-      - name: Handle request
-        if: steps.poll.outputs.has == 'true'
+        with:
+          ref: main
+      - name: Understand the message
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python3 scripts/reply.py
-          if [ -f changed ]; then
-            git add tracker.md
-            git -c user.name="JakeLee111" -c user.email="88223573+JakeLee111@users.noreply.github.com" commit -m "update tracker"
-            git pull -q --rebase origin main && git push origin HEAD:main
-          fi
-      - name: Send reply
-        if: steps.poll.outputs.has == 'true'
+          printf '%s' "$MSG" > request.txt
+          python3 scripts/reply.py plan
+          cp scripts/reply.py plan.json reply.txt "$RUNNER_TEMP/"
+      - name: Update tracker
         run: |
-          [ -s reply.txt ] || echo "Done." > reply.txt
-          curl -sf "https://api.telegram.org/bot$TOKEN/sendMessage" \
-            --data-urlencode chat_id="$CHAT" --data-urlencode text@reply.txt > /dev/null
+          # retry on a fresh main so a concurrent report or message never loses an edit
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/plan.json" "$RUNNER_TEMP/reply.txt" . && rm -f changed
+            python3 "$RUNNER_TEMP/reply.py" apply
+            [ -f changed ] || break
+            git add tracker.md
+            git -c user.name="JakeLee111" -c user.email="88223573+JakeLee111@users.noreply.github.com" commit -qm "update tracker"
+            git push -q origin HEAD:main && break
+            sleep $((try * 3))
+          done
+      - name: Send reply
+        if: always() && env.MSG != ''
+        run: |
+          [ -s reply.txt ] || echo "Sorry, something went wrong. Check the telegram-reply run on GitHub." > reply.txt
+          curl -s "https://api.telegram.org/bot$TOKEN/sendMessage" \
+            --data-urlencode chat_id="$CHAT" --data-urlencode text@reply.txt \
+            ${MSG_ID:+--data-urlencode reply_to_message_id="$MSG_ID"} | jq -c '{ok, description}'

@@ -1,0 +1,27 @@
+// Cloudflare Worker (free plan): receives Telegram messages and starts the telegram-reply workflow.
+// Variables (Worker > Settings > Variables, mark as Secret):
+//   TG_SECRET  same value as the GitHub secret TELEGRAM_WEBHOOK_SECRET
+//   CHAT_ID    same value as the GitHub secret TELEGRAM_CHAT_ID (only your chat is accepted)
+//   GH_TOKEN   fine-grained GitHub token, repo uni-assistant only, permission Contents: read & write
+export default {
+  async fetch(req, env) {
+    if (req.method !== "POST" || req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.TG_SECRET) {
+      return new Response("ok");
+    }
+    const update = await req.json().catch(() => ({}));
+    const m = update.message;
+    if (m && m.text && String(m.chat.id) === String(env.CHAT_ID)) {
+      const r = await fetch("https://api.github.com/repos/JakeLee111/uni-assistant/dispatches", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${env.GH_TOKEN}`,
+          Accept: "application/vnd.github+json",
+          "User-Agent": "uni-assistant-bot",
+        },
+        body: JSON.stringify({ event_type: "telegram", client_payload: { text: m.text.slice(0, 4000), message_id: m.message_id } }),
+      });
+      if (!r.ok) console.log("GitHub dispatch failed", r.status, await r.text());
+    }
+    return new Response("ok"); // always 200 so Telegram doesn't retry
+  },
+};

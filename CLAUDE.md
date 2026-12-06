@@ -63,6 +63,10 @@ Rules:
   - An item is shown in full only when it is new, changed, newly urgent, or due within 3 days.
   - Otherwise it is skipped; list unchanged open items on one line: `Still open: payment, Job Fair, ...`.
   - Skip items marked done, and snoozed items until their snooze date.
+  - Jake updates `Ack` from Telegram (`done <date>`, `missed <date>`, `snoozed until <date>`) and may move dates,
+    add notes ("Jake <date>: ...") or add rows ("added by Jake"). His edits win: never clear or overwrite them,
+    never show a done/missed item again (not even in "Still open"), and only reopen one if a new announcement
+    or email changes its date (then clear Ack and note it).
   - Announcements and emails appear once (first report after they are seen), never again.
   - Don't list an empty course or "nothing new" as an announcement bullet; omit it. If nothing at all changed and nothing is urgent: short report (date, URGENT None, Still open line, Next).
   - UPCOMING shows only items due within 14 days (30 days only for exams/payments).
