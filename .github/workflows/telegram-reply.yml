@@ -1,6 +1,6 @@
 # Handles your Telegram messages. Telegram -> Cloudflare Worker (cloudflare/worker.js) -> this workflow,
 # usually within a minute. Gemini reads the message and proposes changes; scripts/reply.py edits tracker.md
-# (done / snooze / undo / new date / note / new item) or just answers. Run it by hand from the Actions tab to test.
+# Text and voice messages both work. (done / snooze / undo / new date / note / new item) or just answers. Run it by hand from the Actions tab to test.
 name: telegram-reply
 on:
   repository_dispatch:
@@ -20,6 +20,7 @@ jobs:
       CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
       MSG: ${{ github.event.client_payload.text || inputs.text }}
       MSG_ID: ${{ github.event.client_payload.message_id }}
+      VOICE: ${{ github.event.client_payload.voice }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,6 +30,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           printf '%s' "$MSG" > request.txt
+          if [ -n "$VOICE" ]; then
+            path=$(curl -s "https://api.telegram.org/bot$TOKEN/getFile" --data-urlencode file_id="$VOICE" | jq -r '.result.file_path // empty')
+            [ -n "$path" ] && curl -sf "https://api.telegram.org/file/bot$TOKEN/$path" -o voice.ogg || echo "voice download failed"
+          fi
           python3 scripts/reply.py plan
           cp scripts/reply.py plan.json reply.txt "$RUNNER_TEMP/"
       - name: Update tracker
@@ -45,7 +50,7 @@ jobs:
             sleep $((try * 3))
           done
       - name: Send reply
-        if: always() && env.MSG != ''
+        if: always() && (env.MSG != '' || env.VOICE != '')
         run: |
           [ -s reply.txt ] || echo "Sorry, something went wrong. Check the telegram-reply run on GitHub." > reply.txt
           curl -s "https://api.telegram.org/bot$TOKEN/sendMessage" \

@@ -1,4 +1,4 @@
-// Cloudflare Worker (free plan): receives Telegram messages and starts the telegram-reply workflow.
+// Cloudflare Worker (free plan): receives Telegram text and voice messages and starts the telegram-reply workflow.
 // Variables (Worker > Settings > Variables, mark as Secret):
 //   TG_SECRET  same value as the GitHub secret TELEGRAM_WEBHOOK_SECRET
 //   CHAT_ID    same value as the GitHub secret TELEGRAM_CHAT_ID (only your chat is accepted)
@@ -10,7 +10,8 @@ export default {
     }
     const update = await req.json().catch(() => ({}));
     const m = update.message;
-    if (m && m.text && String(m.chat.id) === String(env.CHAT_ID)) {
+    const voice = m && (m.voice || m.audio);
+    if (m && (m.text || voice) && String(m.chat.id) === String(env.CHAT_ID)) {
       const r = await fetch("https://api.github.com/repos/JakeLee111/uni-assistant/dispatches", {
         method: "POST",
         headers: {
@@ -18,7 +19,11 @@ export default {
           Accept: "application/vnd.github+json",
           "User-Agent": "uni-assistant-bot",
         },
-        body: JSON.stringify({ event_type: "telegram", client_payload: { text: m.text.slice(0, 4000), message_id: m.message_id } }),
+        body: JSON.stringify({ event_type: "telegram", client_payload: {
+          text: (m.text || m.caption || "").slice(0, 4000),
+          voice: voice ? voice.file_id : "",
+          message_id: m.message_id,
+        } }),
       });
       if (!r.ok) console.log("GitHub dispatch failed", r.status, await r.text());
     }
