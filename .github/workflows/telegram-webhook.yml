@@ -1,0 +1,34 @@
+# One-time setup: points your Telegram bot at the Cloudflare Worker. Run from the Actions tab.
+#   action=info   shows where Telegram currently delivers messages (and any delivery error)
+#   action=set    sends messages to worker_url (needs secret TELEGRAM_WEBHOOK_SECRET)
+#   action=delete stops delivery to the Worker
+name: telegram-webhook
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: [info, set, delete]
+        default: info
+      worker_url:
+        description: Worker URL, e.g. https://uni-bot.<you>.workers.dev (only for set)
+        required: false
+jobs:
+  webhook:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
+      URL: ${{ inputs.worker_url }}
+    steps:
+      - name: ${{ inputs.action }}
+        run: |
+          api="https://api.telegram.org/bot$TOKEN"
+          case "${{ inputs.action }}" in
+            set)
+              [ -n "$URL" ] && [ -n "$SECRET" ] || { echo "Need worker_url and the TELEGRAM_WEBHOOK_SECRET secret"; exit 1; }
+              curl -s "$api/setWebhook" --data-urlencode url="$URL" --data-urlencode secret_token="$SECRET" \
+                --data-urlencode allowed_updates='["message"]' --data-urlencode drop_pending_updates=false | jq -c . ;;
+            delete) curl -s "$api/deleteWebhook" | jq -c . ;;
+          esac
+          curl -s "$api/getWebhookInfo" | jq '.result | {url, pending_update_count, last_error_date, last_error_message}'
