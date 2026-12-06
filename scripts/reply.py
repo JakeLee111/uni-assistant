@@ -111,11 +111,15 @@ def tracker_view(lines):
         out.append(" | ".join(c[k] for k in (DUE, COURSE, TYPE, ITEM, STATUS, NOTES, ACK)))
     return "\n".join(out)
 
-def gemini(prompt):
+def gemini(prompt, audio=None):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("no GEMINI_API_KEY")
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+    parts = [{"text": prompt}]
+    if audio:
+        import base64
+        parts.append({"inline_data": {"mime_type": "audio/ogg", "data": base64.b64encode(audio).decode()}})
+    body = json.dumps({"contents": [{"parts": parts}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}).encode()
     err = None
     for model in MODELS:
@@ -155,6 +159,10 @@ def simple_command(msg, lines):
 
 def plan():
     msg = open("request.txt").read().strip() if os.path.exists("request.txt") else ""
+    audio = open("voice.ogg", "rb").read() if os.path.exists("voice.ogg") else None
+    if audio:
+        msg = (msg + "\n" if msg else "") + ("(Jake sent a VOICE MESSAGE, attached as audio. Transcribe it, act on it, "
+               "and start \"reply\" with: Heard: \"<short transcript>\")")
     lines = open(TRACKER).read().splitlines(True)
     report = open(REPORT).read() if os.path.exists(REPORT) else "(none)"
     if not msg:
@@ -167,9 +175,9 @@ def plan():
             for k, v in (("{today}", TODAY.isoformat()), ("{weekday}", TODAY.strftime("%A")),
                          ("{tracker}", tracker_view(lines)), ("{report}", report), ("{msg}", msg)):
                 prompt = prompt.replace(k, v)
-            p = gemini(prompt)
+            p = gemini(prompt, audio)
         except Exception as e:
-            p = simple_command(msg, lines) or {"changes": [], "add": [], "reply":
+            p = (None if audio else simple_command(msg, lines)) or {"changes": [], "add": [], "reply":
                  f"Sorry, {e}. Try again in a minute, or use: done <item>, snooze <item> <date>, undo <item>."}
     p.setdefault("changes", []); p.setdefault("add", []); p.setdefault("reply", "")
     json.dump(p, open(PLAN, "w"), ensure_ascii=False, indent=1)
