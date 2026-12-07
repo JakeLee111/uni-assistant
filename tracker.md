@@ -11,7 +11,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-11-27 | STIU | Event | Job Fair + Open House (16 companies); ITE slot 12:00–13:00 | 2026-11-12 | ✅ passed | Optional | 2026-11-27 | |
 | 2026-11-27 | ITE353 | Class | No class Fri 27 Nov (Open House); make-up details TBA from prof | 2026-11-25 | 📢 | Watch for make-up date | 2026-11-27 | |
 | 2026-11-30 12:30 | BSC120 | Assignment | 02_CA_Week_2 (Coding Club Mini Website), 10 pts | 2026-11-22 | ❌ past due | Submission status unknown; check Blackboard. Dropped from report 3 Dec | 2026-11-30 | |
-| 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ✅ done | | 2026-11-30 | done 2026-12-06 |
+| 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ✅ done | | 2026-11-30 | done 2026-12-07 |
 | 2026-12-03 14:10 | CSC353 | Assignment | Class Activity (ITE353 course), 100 pts | 2026-12-03 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-04 | |
 | 2026-12-03 16:30 | ITE210 | Assignment | Class Activity (2) - Week 3, 25 pts | 2026-12-02 (first seen) | ❌ past due | Submission status unknown; check Blackboard | 2026-12-03 | |
 | 2026-12-05 12:15 | BSC120 | Assignment | 01_Assignment_Week_3 (HTML Elements Review), 100 pts | 2026-12-02 | ✅ done | Submission status unknown; check Blackboard | 2026-12-06 | done 2026-12-06 |
