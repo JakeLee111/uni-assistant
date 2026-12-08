@@ -18,7 +18,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-05 | BSC/CIS Advising | Registration | Term 3/2026 course selection via advising site (email Surekha Lanka) | 2026-11-28 (first seen) | ✅ done | Deadline passed 5 Dec; check advising site / email Surekha Lanka | 2026-12-06 | done 2026-12-06 |
 | 2026-12-08 12:30 | PSY101 | Class | Make-up class for 10 Dec holiday, Room 2302 | 2026-11-19 | ✅ done | | 2026-12-06 | done 2026-12-06 |
 | 2026-12-10 23:59 | ITE210 | Assignment | Assignment (1) - Week 2, 20 pts | 2026-11-28 (first seen) | ✅ done | | 2026-12-07 | done 2026-12-07 |
-| 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
+| 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ✅ done | | 2026-11-27 | done 2026-12-08 |
 | 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ⬜ | | 2026-12-05 | |
 | 2026-12-16 08:49 | Stamford IT | Password | Domain password expires; change at accounts.stamford.edu | 2026-12-01 | ⬜ | ⚠️ Action needed (expired password breaks scraper) | 2026-12-02 | |
 | 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ⬜ | APA style guide + AI-use rules posted | 2026-12-02 | |
