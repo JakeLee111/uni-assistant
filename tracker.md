@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-12 08:05 (Asia/Bangkok)
+Last report: 2026-12-13 08:00 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -20,7 +20,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-09 10:30 | CSC/ITE499 | Event | Internship Orientation (Term 3/2026), IT Lab or online, 10:30–11:00; email Surekha Lanka (only if registered for internship) | 2026-12-08 (first seen) | ✅ passed | ⚠️ | 2026-12-09 | |
 | 2026-12-09 14:10 | CSC353 | Assignment | Class Activity 3 (ITE353 course), 20 pts | 2026-12-09 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-10 | |
 | 2026-12-09 12:30 | ITE353 | Class | Make-up class, Room 2202, 12:30–14:30 | 2026-12-08 | ✅ passed | 📢 | 2026-12-09 | |
-| 2026-12-16 12:30 | ITE353 | Class | Make-up class, Room 2503, 12:30–14:30 | 2026-12-08 | ⬜ | 📢 Same time as ITE210 make-up (Room 1204) — clash | 2026-12-09 | |
+| 2026-12-16 12:30 | ITE353 | Class | Make-up class, Room 2503, 12:30–14:30 | 2026-12-08 | ⬜ | 📢 Same time as ITE210 make-up (Room 1204) — clash | 2026-12-13 | |
 | 2026-12-10 23:59 | ITE210 | Assignment | Assignment (1) - Week 2, 20 pts | 2026-11-28 (first seen) | ✅ done | | 2026-12-07 | done 2026-12-07 |
 | 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ✅ done | | 2026-11-27 | done 2026-12-08 |
 | 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ⬜ | | 2026-12-05 | |
