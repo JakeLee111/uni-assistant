@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-14 08:00 (Asia/Bangkok)
+Last report: 2026-12-15 08:00 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -14,16 +14,16 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-01 12:30 | PSY101 | Class | Make-up class for 7 Dec holiday, Room 2204 | 2026-11-19 | ✅ done | | 2026-11-30 | done 2026-12-07 |
 | 2026-12-03 14:10 | CSC353 | Assignment | Class Activity (ITE353 course), 100 pts | 2026-12-03 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-04 | |
 | 2026-12-03 16:30 | ITE210 | Assignment | Class Activity (2) - Week 3, 25 pts | 2026-12-02 (first seen) | ❌ past due | Submission status unknown; check Blackboard | 2026-12-03 | |
-| 2026-12-05 12:15 | BSC120 | Assignment | 01_Assignment_Week_3 (HTML Elements Review), 100 pts | 2026-12-02 | ✅ done | Submission status unknown; check Blackboard | 2026-12-06 | done 2026-12-06 |
+| 2026-12-05 12:15 | BSC120 | Assignment | 01_Assignment_Week_3 (HTML Elements Review), 100 pts | 2026-12-02 | ✅ done | Submission status unknown; check Blackboard. 15 Dec: Blackboard column now shows due 15 Dec 10:30 (not reopened, Jake acked done) | 2026-12-06 | done 2026-12-06 |
 | 2026-12-05 | BSC/CIS Advising | Registration | Term 3/2026 course selection via advising site (email Surekha Lanka) | 2026-11-28 (first seen) | ✅ done | Deadline passed 5 Dec; check advising site / email Surekha Lanka | 2026-12-06 | done 2026-12-06 |
 | 2026-12-08 12:30 | PSY101 | Class | Make-up class for 10 Dec holiday, Room 2302 | 2026-11-19 | ✅ done | | 2026-12-06 | done 2026-12-06 |
 | 2026-12-09 10:30 | CSC/ITE499 | Event | Internship Orientation (Term 3/2026), IT Lab or online, 10:30–11:00; email Surekha Lanka (only if registered for internship) | 2026-12-08 (first seen) | ✅ passed | ⚠️ | 2026-12-09 | |
-| 2026-12-09 14:10 | CSC353 | Assignment | Class Activity 3 (ITE353 course), 20 pts | 2026-12-09 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-10 | |
 | 2026-12-09 12:30 | ITE353 | Class | Make-up class, Room 2202, 12:30–14:30 | 2026-12-08 | ✅ passed | 📢 | 2026-12-09 | |
-| 2026-12-16 12:30 | ITE353 | Class | Make-up class, Room 2503, 12:30–14:30 | 2026-12-08 | ⬜ | 📢 Same time as ITE210 make-up (Room 1204) — clash | 2026-12-14 | |
+| 2026-12-15 23:58 | CSC353 | Assignment | Class Activity 3 (ITE353 course), 30 pts | 2026-12-09 | ⬜ | 📢 moved from 2026-12-09 14:10 (Blackboard due date changed; 20 → 30 pts) | 2026-12-15 | |
+| 2026-12-16 12:30 | ITE353 | Class | Make-up class, Room 2503, 12:30–14:30 | 2026-12-08 | ⬜ | 📢 Same time as ITE210 make-up (Room 1204) — clash | 2026-12-15 | |
 | 2026-12-10 23:59 | ITE210 | Assignment | Assignment (1) - Week 2, 20 pts | 2026-11-28 (first seen) | ✅ done | | 2026-12-07 | done 2026-12-07 |
 | 2026-12-16 12:30 | ITE210 | Class | Make-up class (Week 4 Monday holiday), Room 1204, 12:30–14:30 | 2026-11-26 (first seen) | ✅ done | | 2026-11-27 | done 2026-12-08 |
-| 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ⬜ | | 2026-12-14 | |
+| 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ⬜ | | 2026-12-15 | |
 | 2026-12-16 08:49 | Stamford IT | Password | Domain password expires; change at accounts.stamford.edu | 2026-12-01 | ✅ done | ⚠️ Action needed (expired password breaks scraper); reminder email Wed 9 Dec | 2026-12-12 | done 2026-12-12 |
 | 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ⬜ | APA style guide + AI-use rules posted | 2026-12-10 | |
 | 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
