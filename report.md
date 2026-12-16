@@ -1,12 +1,15 @@
-Tue 15 Dec
+Wed 16 Dec
 
 URGENT
-1. CSC353 Class Activity 3 — due today 23:58 (moved from 9 Dec) 📢
-2. CSC353 Make-up class — Wed 16 Dec 12:30, Room 2503 (clashes with ITE210 make-up, Room 1204)
+1. ITE353 Make-up class — today 12:30–14:30, Room 2503 · clashes with ITE210 make-up (Room 1204; marked done) 📢
+2. ITE210 Assignment (2) Week 3 — due tomorrow Thu 17 Dec 23:59 ⚠️
 
 UPCOMING
-3. ITE210 Assignment (2) — Thu 17 Dec 23:59
+None
 
-Still open: PSY101 Midterm Paper (24 Dec), ITE210 make-up class (13 Jan)
+ANNOUNCEMENTS
+• BSC120: late submissions not accepted; class activities only during class time; no resubmission 📢
 
-Next: finish CSC353 Class Activity 3 today → Blackboard > CSC353 > Class Activity 3
+Still open: PSY101 Midterm Paper (24 Dec 09:30 · start writing this week), ITE210 make-up (13 Jan)
+
+Next: finish and submit ITE210 Assignment (2) on Blackboard today, before tomorrow's 23:59 deadline.
