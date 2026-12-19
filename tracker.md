@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-18 08:00 (Asia/Bangkok)
+Last report: 2026-12-19 08:00 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -28,7 +28,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-17 23:59 | ITE210 | Assignment | Assignment (2) - Week 3, 30 pts (replaces earlier "Class Activity (2)" column) | 2026-12-05 (first seen) | ❌ past due | Passed 17 Dec 23:59; submission status unknown; check Blackboard. Dropped from report 21 Dec. 17 Dec: Class Activity (2) column now shows due 16 Dec 14:00 (past) | 2026-12-17 | |
 | 2026-12-16 08:49 | Stamford IT | Password | Domain password expires; change at accounts.stamford.edu | 2026-12-01 | ✅ done | ⚠️ Action needed (expired password breaks scraper); reminder email Wed 9 Dec | 2026-12-12 | done 2026-12-12 |
 | 2026-12-17 12:30 | BSC120 | Assignment | 03_CA_Week_4 (Introduction to CSS), 15 pts | 2026-12-18 (first seen) | ❌ past due | Newly seen after due date. Submission status unknown; check Blackboard | 2026-12-18 | |
-| 2026-12-21 | CSC353 | Quiz | Quiz, computer-based, rooms EN-ILT-01 to EN-ILT-02 (time not stated) | 2026-12-17 | ⬜ | 📢 Announced 17 Dec. Check time with prof | 2026-12-18 | |
+| 2026-12-21 | CSC353 | Quiz | Quiz, computer-based, rooms EN-ILT-01 to EN-ILT-02 (time not stated) | 2026-12-17 | ⬜ | 📢 Announced 17 Dec. Check time with prof | 2026-12-19 | |
 | 2026-12-24 | CSC353 | Exam | Midterm, computer-based, EN-ILT-01 to EN-ILT-03, first 66 slides (time not stated) | 2026-12-17 | ⬜ | 📢 Same day as PSY101 Midterm Paper due 09:30 | 2026-12-18 | |
 | 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ⬜ | APA style guide + AI-use rules posted | 2026-12-10 | |
 | 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
