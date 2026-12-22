@@ -1,13 +1,16 @@
-Mon 21 Dec
+Tue 22 Dec
 
 URGENT
-1. CSC353 Quiz — today, computer-based, EN-ILT-01/02 (time not stated) · check time with prof ⚠️
-2. BSC120 Quiz 1 — today in class, weeks 1–4 · bring charged laptop ⚠️
-3. CSC353 Midterm — Thu 24 Dec, EN-ILT-01 to 03, first 66 slides · study from tonight
-4. PSY101 Midterm Paper — Thu 24 Dec 09:30, submit online
-5. ITE210 Midterm — Thu 24 Dec 14:30–16:30, Room 1305, paper-based, weeks 1–4 · study Tue + Wed
+1. PSY101 Midterm Paper — Thu 24 Dec 09:30 (online submit) · finish draft by Wed
+2. CSC353 Midterm — Thu 24 Dec, computer-based, EN-ILT-01 to 03, time not stated ⚠️ · study slides 1–66 today + Wed, ask prof for the time
+3. ITE210 Midterm — Thu 24 Dec 14:30–16:30, Room 1305, paper-based, weeks 1–4 · study today + Wed
 
 UPCOMING
 None
 
-Next: get ready for today's BSC120 and CSC353 quizzes, then finish the PSY101 paper before Thu 09:30.
+ANNOUNCEMENTS
+Nothing new
+
+Still open: ITE210 make-up class 13 Jan
+
+Next: finish the PSY101 midterm paper, then start CSC353 slides 1–66.
