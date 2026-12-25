@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-24 08:00 (Asia/Bangkok)
+Last report: 2026-12-25 08:00 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 
@@ -30,10 +30,10 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-17 12:30 | BSC120 | Assignment | 03_CA_Week_4 (Introduction to CSS), 15 pts | 2026-12-18 (first seen) | ❌ past due | Newly seen after due date. Submission status unknown; check Blackboard | 2026-12-18 | |
 | 2026-12-21 | CSC353 | Quiz | Quiz, computer-based, rooms EN-ILT-01 to EN-ILT-02 (time not stated) | 2026-12-17 | ✅ passed | 📢 Announced 17 Dec. Held 21 Dec | 2026-12-21 | |
 | 2026-12-21 | BSC120 | Quiz | Quiz 1, computer-based, during class, weeks 1–4; bring charged laptop | 2026-12-19 | ✅ passed | Announced 19 Dec. Held 21 Dec | 2026-12-21 | |
-| 2026-12-24 | CSC353 | Exam | Midterm, computer-based, EN-ILT-01 to EN-ILT-03, first 66 slides (time not stated) | 2026-12-17 | ⬜ | 📢 Same day as PSY101 Midterm Paper due 09:30, BSC120 Midterm 10:30 and ITE210 Midterm 14:30 | 2026-12-24 | |
-| 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ⬜ | APA style guide + AI-use rules posted | 2026-12-24 | |
-| 2026-12-24 10:30 | BSC120 | Exam | Midterm, computer-based, during class 10:30–12:15, all topics so far; bring charged laptop | 2026-12-22 | ⬜ | 📢 Announced 22 Dec by Ajarn Wendy | 2026-12-24 | |
-| 2026-12-24 14:30 | ITE210 | Exam | Midterm, paper-based, Room 1305, 14:30–16:30, weeks 1–4; no notes/slides/phones | 2026-12-19 | ⬜ | Announced 19 Dec. (23 Dec: status corrected, exam is 24 Dec, not yet held) | 2026-12-24 | |
+| 2026-12-24 | CSC353 | Exam | Midterm, computer-based, EN-ILT-01 to EN-ILT-03, first 66 slides (time not stated) | 2026-12-17 | ✅ passed | 📢 Same day as PSY101 Midterm Paper due 09:30, BSC120 Midterm 10:30 and ITE210 Midterm 14:30 | 2026-12-24 | |
+| 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-24 | |
+| 2026-12-24 10:30 | BSC120 | Exam | Midterm, computer-based, during class 10:30–12:15, all topics so far; bring charged laptop | 2026-12-22 | ✅ passed | 📢 Announced 22 Dec by Ajarn Wendy | 2026-12-24 | |
+| 2026-12-24 14:30 | ITE210 | Exam | Midterm, paper-based, Room 1305, 14:30–16:30, weeks 1–4; no notes/slides/phones | 2026-12-19 | ✅ passed | Announced 19 Dec. (23 Dec: status corrected, exam is 24 Dec, not yet held) | 2026-12-24 | |
 | 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | |
 | Date TBA (payment) | Finance | Payment | Final-round reminder: outstanding balance THB 70,860 (as of 15 Nov); deadline date truncated in email, check full email | 2026-11-16 | ✅ done | Email Mon 16 Nov. Wed 18 Nov: Cashier sent 2 payment links (THB 32,000 + 38,860 = 70,860) | 2026-11-23 | done 2026-12-06 |
 | Week 1 of next term (date TBA) | CSC357 | Meeting | Meet Prof. Shuvra Tripura at office to discuss final grade (AI Capstone) | 2026-11-05 | ✅ done | Email Thu 5 Nov; confirm exact date. Tue 17 Nov: prof replied with grading explanation (email truncated) | 2026-11-23 | done 2026-12-06 |
