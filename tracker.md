@@ -1,5 +1,5 @@
 # Deadline tracker — Term 2-2026
-Last report: 2026-12-25 08:00 (Asia/Bangkok)
+Last report: 2026-12-26 08:00 (Asia/Bangkok)
 Courses: PSY101 Everyday Psychology · ITE210 Social & Professional Issues in IT · BSC120 Web Development I · CSC353 Machine Learning Foundation
 Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 

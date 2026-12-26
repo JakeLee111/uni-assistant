@@ -1,8 +1,8 @@
-Fri 25 Dec
+Sat 26 Dec
 
 URGENT
 None
 
-Still open: ITE210 make-up class 13 Jan (Room 2503)
+Still open: ITE210 make-up class Wed 13 Jan 12:30, Room 2503
 
-Next: check Blackboard that the PSY101 midterm paper shows as submitted.
+Next: nothing due today — rest up after midterms.
