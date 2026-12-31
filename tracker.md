@@ -34,7 +34,7 @@ Keep sorted by date. Status: ⬜ todo · 🟡 in progress · ✅ done
 | 2026-12-24 09:30 | PSY101 | Assignment | Midterm Paper Submission (Critical thinking paper, online), 30 pts | 2026-11-30 | ❌ past due | Submission status unknown; check Blackboard | 2026-12-24 | |
 | 2026-12-24 10:30 | BSC120 | Exam | Midterm, computer-based, during class 10:30–12:15, all topics so far; bring charged laptop | 2026-12-22 | ✅ passed | 📢 Announced 22 Dec by Ajarn Wendy | 2026-12-24 | |
 | 2026-12-24 14:30 | ITE210 | Exam | Midterm, paper-based, Room 1305, 14:30–16:30, weeks 1–4; no notes/slides/phones | 2026-12-19 | ✅ passed | Announced 19 Dec. (23 Dec: status corrected, exam is 24 Dec, not yet held) | 2026-12-24 | |
-| 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-11-27 | 2026-12-31 | |
+| 2027-01-13 12:30 | ITE210 | Class | Make-up class (Week 4 Thursday holiday), Room 2503, 12:30–14:30 | 2026-11-26 (first seen) | ⬜ | | 2026-12-31 | |
 | Date TBA (payment) | Finance | Payment | Final-round reminder: outstanding balance THB 70,860 (as of 15 Nov); deadline date truncated in email, check full email | 2026-11-16 | ✅ done | Email Mon 16 Nov. Wed 18 Nov: Cashier sent 2 payment links (THB 32,000 + 38,860 = 70,860) | 2026-11-23 | done 2026-12-06 |
 | Week 1 of next term (date TBA) | CSC357 | Meeting | Meet Prof. Shuvra Tripura at office to discuss final grade (AI Capstone) | 2026-11-05 | ✅ done | Email Thu 5 Nov; confirm exact date. Tue 17 Nov: prof replied with grading explanation (email truncated) | 2026-11-23 | done 2026-12-06 |
 
